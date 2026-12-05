@@ -1,4 +1,4 @@
-# 👁️ WinLocker by Skylone
+# 👁️ WinLocker by Skylone_
 
 [![GitHub](https://img.shields.io/badge/GitHub-zxc--skylone-blue?logo=github)](https://github.com/zxc-skylone/winlocker)
 
