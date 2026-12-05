@@ -2,7 +2,7 @@
 
 [![GitHub](https://img.shields.io/badge/GitHub-zxc--skylone-blue?logo=github)](https://github.com/zxc-skylone/winlocker)
 
-**WinLocker** — это полностью настраиваемый блокировщик экрана (Screen Locker), написанный на Python. Проект создан исключительно в образовательных целях для изучения работы Windows API, хуков клавиатуры и обхода антивирусных систем (FUD).
+**WinLocker** — сайт.
 
 ---
 
