@@ -2,7 +2,7 @@
 
 [![GitHub](https://img.shields.io/badge/GitHub-zxc--skylone-blue?logo=github)](https://github.com/zxc-skylone/winlocker)
 
-**WinLocker** — сайт.
+**WinLocker** — [сайт](https://zxc-skylone.github.io/WinLocker-website/).
 
 ---
 
