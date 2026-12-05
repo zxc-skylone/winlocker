@@ -24,3 +24,4 @@
 2. Скачайте репозиторий или клонируйте его:
    ```bash
    git clone https://github.com/zxc-skylone/winlocker.git
+3. Запустите builder.bat и все готово!
